@@ -1,0 +1,207 @@
+{
+  "schema_version": 1,
+  "processing_version": "sotw-external-quality-v1",
+  "scope": "SOTW public GDP latest/recorded replay and core coverage semantic checks only",
+  "context": {
+    "vantage": "github-hosted",
+    "repository": "dregon03/sotw-status",
+    "run_id": "48524733499",
+    "run_attempt": "1",
+    "commit": "f80e94227af6516097fa9d2cd5a1a37c9eb8f3d9",
+    "ref": "refs/heads/main",
+    "event": "schedule",
+    "run_url": "https://github.com/dregon03/sotw-status/actions/runs/48524733499",
+    "runner_os": "Linux",
+    "runner_image": "ubuntu24",
+    "runner_image_version": "20261129.29.1",
+    "runner_geography": "not_established",
+    "schedule": "17 */2 * * *",
+    "activation_at": "2026-10-12T14:17:00.000Z"
+  },
+  "started_at": "2026-12-10T10:25:00.698Z",
+  "finished_at": "2026-12-10T10:25:02.964Z",
+  "observation_bucket_start": "2026-12-10T10:17:00.000Z",
+  "bucket_policy": {
+    "seconds": 7200,
+    "offset_seconds": 1020,
+    "scheduled_time": null,
+    "scheduled_time_precision": "not supplied by GitHub schedule event",
+    "scheduled_coverage_eligible": true,
+    "assignment": "actual first-attempt start bucket; never retrospectively assigned to an earlier intended slot"
+  },
+  "request_budget": 4,
+  "per_request_timeout_ms": 8000,
+  "max_response_bytes": 2097152,
+  "observations": [
+    {
+      "endpoint": "macro_latest",
+      "method": "GET",
+      "url": "https://statisticsoftheworld.com/api/v1/economic-data?series=EUROSTAT.GDP.YOY.Q&latest=1",
+      "started_at": "2026-12-10T10:25:00.698Z",
+      "finished_at": "2026-12-10T10:25:01.021Z",
+      "latency_ms": 322.228,
+      "latency_basis": "check_start_through_response_validation_including_checkpoint",
+      "http_status": 200,
+      "response_bytes": 33904,
+      "response_sha256": "1edd986122ece38aa1dbe0c645b01165800ce185fbce950342a48b1236f9c96d",
+      "success": true,
+      "outcome": "valid",
+      "error_class": null,
+      "semantic": {
+        "classification": "valid_data",
+        "observations": 39,
+        "missing_values": 0,
+        "withheld_unreliable": 0,
+        "zero_values": 0,
+        "series_id": "EUROSTAT.GDP.YOY.Q",
+        "unit": "% y/y",
+        "definition_sha256": "21036f90d940205011816538e9cfff78b21a525da8658868c03198309a41bc2a",
+        "generation": "63f7efa0-8d62-4803-876a-48f5a658306f",
+        "evidence_ids": [
+          "50bd6221f60e65b5151bf882a78f6cbe98214f7fb47157f1f420dad7d8611908"
+        ],
+        "source_observation_sha256": "2c98c5442cf0c3afe00a2cc061610192ad8aa02c253ce05493fb95091323ddee",
+        "source_hash_basis": "sorted source-observation-fields-v1; clock-derived reference age excluded",
+        "source_capture_hashes": [
+          {
+            "payload_sha256": "040a3fe5583d2f9e8c295fff847f5ae8d5c9e43c08195538b0ca364ef75734d2",
+            "capture_envelope_sha256": "7667ba1238495b9d3b2884b1a378b1ecdb19cb27f8b6cd7a68217ce02d0a1969"
+          }
+        ]
+      }
+    },
+    {
+      "endpoint": "data_status",
+      "method": "GET",
+      "url": "https://statisticsoftheworld.com/api/v1/data-status",
+      "started_at": "2026-12-10T10:25:01.024Z",
+      "finished_at": "2026-12-10T10:25:02.088Z",
+      "latency_ms": 1064.56,
+      "latency_basis": "check_start_through_response_validation_including_checkpoint",
+      "http_status": 200,
+      "response_bytes": 246897,
+      "response_sha256": "e3930dd6762508065532ae8296da33ba21d8df2aefbae7574dbb34b2ac44bbf8",
+      "success": true,
+      "outcome": "valid",
+      "error_class": null,
+      "semantic": {
+        "classification": "valid_data",
+        "definitions": 214,
+        "observed_pairs": 6419,
+        "missing_values": 1,
+        "unreliable_pairs": 5,
+        "older_pairs": 2237,
+        "optional_operating_tracker": "measuring",
+        "optional_release_tracker": "observing",
+        "core_definition_generation_sha256": "2efda7e86017620f02e193ce0818b502d8323dc4a69cc1ef245efaaa184fa56e",
+        "publisher_release_latency_measured": false
+      }
+    },
+    {
+      "endpoint": "macro_recorded",
+      "method": "GET",
+      "url": "https://statisticsoftheworld.com/api/v1/economic-data?series=EUROSTAT.GDP.YOY.Q&latest=1&recorded=1",
+      "started_at": "2026-12-10T10:25:02.089Z",
+      "finished_at": "2026-12-10T10:25:02.668Z",
+      "latency_ms": 578.818,
+      "latency_basis": "check_start_through_response_validation_including_checkpoint",
+      "http_status": 200,
+      "response_bytes": 37452,
+      "response_sha256": "1fd7341d48b612db488866570f503de4971972457952f37c6ac5da816174d8db",
+      "success": true,
+      "outcome": "valid",
+      "error_class": null,
+      "semantic": {
+        "classification": "valid_data",
+        "observations": 39,
+        "missing_values": 0,
+        "withheld_unreliable": 0,
+        "zero_values": 0,
+        "series_id": "EUROSTAT.GDP.YOY.Q",
+        "unit": "% y/y",
+        "definition_sha256": "21036f90d940205011816538e9cfff78b21a525da8658868c03198309a41bc2a",
+        "generation": "63f7efa0-8d62-4803-876a-48f5a658306f",
+        "evidence_ids": [
+          "50bd6221f60e65b5151bf882a78f6cbe98214f7fb47157f1f420dad7d8611908"
+        ],
+        "source_observation_sha256": "2c98c5442cf0c3afe00a2cc061610192ad8aa02c253ce05493fb95091323ddee",
+        "source_hash_basis": "sorted source-observation-fields-v1; clock-derived reference age excluded",
+        "source_capture_hashes": [
+          {
+            "payload_sha256": "040a3fe5583d2f9e8c295fff847f5ae8d5c9e43c08195538b0ca364ef75734d2",
+            "capture_envelope_sha256": "7667ba1238495b9d3b2884b1a378b1ecdb19cb27f8b6cd7a68217ce02d0a1969"
+          }
+        ],
+        "recorded_pin": {
+          "coverage_start": "2026-10-11T23:07:53.241927Z",
+          "as_of": "2026-12-10T10:20:08.153430Z",
+          "revision": "1863",
+          "publication_generation": "63f7efa0-8d62-4803-876a-48f5a658306f",
+          "source_availability": "not_established",
+          "commit_availability": "not_established",
+          "baseline_origin": "activation_baseline"
+        }
+      }
+    },
+    {
+      "endpoint": "macro_replay",
+      "method": "GET",
+      "url": "https://statisticsoftheworld.com/api/v1/economic-data?series=EUROSTAT.GDP.YOY.Q&latest=1&recorded=1&as_of=2026-12-10T10%3A20%3A08.153430Z&revision=1863",
+      "started_at": "2026-12-10T10:25:02.669Z",
+      "finished_at": "2026-12-10T10:25:02.963Z",
+      "latency_ms": 294.026,
+      "latency_basis": "check_start_through_response_validation_including_checkpoint",
+      "http_status": 200,
+      "response_bytes": 37452,
+      "response_sha256": "2518bc785938d2ace0c23ec41a3dfea17d4c34f14e0b21e3e6e00c94dd36ee35",
+      "success": true,
+      "outcome": "valid",
+      "error_class": null,
+      "semantic": {
+        "classification": "valid_data",
+        "observations": 39,
+        "missing_values": 0,
+        "withheld_unreliable": 0,
+        "zero_values": 0,
+        "series_id": "EUROSTAT.GDP.YOY.Q",
+        "unit": "% y/y",
+        "definition_sha256": "21036f90d940205011816538e9cfff78b21a525da8658868c03198309a41bc2a",
+        "generation": "63f7efa0-8d62-4803-876a-48f5a658306f",
+        "evidence_ids": [
+          "50bd6221f60e65b5151bf882a78f6cbe98214f7fb47157f1f420dad7d8611908"
+        ],
+        "source_observation_sha256": "2c98c5442cf0c3afe00a2cc061610192ad8aa02c253ce05493fb95091323ddee",
+        "source_hash_basis": "sorted source-observation-fields-v1; clock-derived reference age excluded",
+        "source_capture_hashes": [
+          {
+            "payload_sha256": "040a3fe5583d2f9e8c295fff847f5ae8d5c9e43c08195538b0ca364ef75734d2",
+            "capture_envelope_sha256": "7667ba1238495b9d3b2884b1a378b1ecdb19cb27f8b6cd7a68217ce02d0a1969"
+          }
+        ],
+        "recorded_pin": {
+          "coverage_start": "2026-10-11T23:07:53.241927Z",
+          "as_of": "2026-12-10T10:20:08.153430Z",
+          "revision": "1863",
+          "publication_generation": "63f7efa0-8d62-4803-876a-48f5a658306f",
+          "source_availability": "not_established",
+          "commit_availability": "not_established",
+          "baseline_origin": "activation_baseline"
+        }
+      }
+    }
+  ],
+  "counts": {
+    "planned": 4,
+    "attempted": 4,
+    "completed": 4,
+    "successful": 4,
+    "failed": 0,
+    "observer_clock_failures": 0,
+    "unobserved": 0,
+    "valid_missing_or_empty": 0
+  },
+  "state": "complete_valid",
+  "notice": "One external vantage; valid missing values are not request failures. Absent or incomplete attempts remain unobserved. These sampled semantic checks do not establish platform uptime, publisher availability or a service guarantee.",
+  "attempt_id": "ecee017922c02567ad1bc5c03ec6a0ab965bb01062973b27704426ba0c12123f",
+  "observer_script_sha256": "cb7186235d527fe2bba617172e36b5379869ebbec20c34e26153e89c05eefb24"
+}
