@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "storage": "public-git-commit-v1",
+  "repository": "dregon03/sotw-status",
+  "repository_id": 1415634723,
+  "workflow_id": 382172461,
+  "workflow_path": ".github/workflows/external-quality.yml",
+  "source_commit": "7dfd28c1ca4b3e2ff488051974e04bbad3c31469",
+  "source_ref": "refs/heads/main",
+  "run_id": "50737159586",
+  "run_attempt": "1",
+  "event": "schedule",
+  "run_url": "https://github.com/dregon03/sotw-status/actions/runs/50737159586",
+  "attempt_id": "6c886292b245637b5a186e2d49669534665107155cfc6eb9e0cb6ad87114ad4e",
+  "published_at": "2026-12-21T05:41:48.944Z",
+  "code_sha256": {
+    "observer": "cb7186235d527fe2bba617172e36b5379869ebbec20c34e26153e89c05eefb24",
+    "publisher": "3b7cb96ccaebd33ae20c0c0f5445156b449eca3e4226c1d030bc5451d2609745",
+    "workflow": "bdd938553e484629b3b1b4ba3146ba65cde23ce3721f2341f4b3b9ae493c9488",
+    "package_manifest": "c7b8cd8cc66cf26d4336110d741fbe07b67e24b0c0bf72df942109e69424e4fd"
+  },
+  "files": [
+    {
+      "path": "observation.json",
+      "sha256": "a646b2074833fd69c1e58c5df8b1a029f0ebd2848992a3094632659168fd3164",
+      "byte_count": 8806
+    },
+    {
+      "path": "manifest.json",
+      "sha256": "32d016d070377fda72cf11417e9e42dbdb2801d0697d6360432ad62fa4e5bcb4",
+      "byte_count": 519
+    }
+  ],
+  "trust_notice": "Verify GitHub source run/attempt, source code pins and the atomic publication commit independently. These hashes are integrity evidence, not a substitute for provenance. No artifact archive is created."
+}
