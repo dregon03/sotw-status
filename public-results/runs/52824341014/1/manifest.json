@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "processing_version": "sotw-external-quality-v1",
+  "files": [
+    {
+      "path": "observation.json",
+      "sha256": "d85731a42eef343b4928c9d9043ca096d6aa85b269df7fd3c31715f38e1ad3f9",
+      "byte_count": 8809
+    }
+  ],
+  "attempt_id": "f7350be215917acb4b8eab9a644325b4cbe75ce3b63db27a98d4d58522c1e1ec",
+  "github_run_url": "https://github.com/dregon03/sotw-status/actions/runs/52824341014",
+  "observer_script_sha256": "cb7186235d527fe2bba617172e36b5379869ebbec20c34e26153e89c05eefb24"
+}
